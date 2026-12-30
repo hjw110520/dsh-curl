@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "curl console",
+    "description": "Paste a curl command, send it, and read the JSON response. Requests run in the Host process, so a LAN or non-CORS API answers exactly as it does from a terminal. Open it from the braces icon in the left panel rail; the command box, the parsed request, the JSON tree, and the last 20 commands are all on one page."
+  }
+}

@@ -1,0 +1,8 @@
+# @local/dsh-curl: one Host row owning the curl parser and the authenticated
+# fetch routes the page calls. The page itself is the package's Client half.
+- insert:
+    - id: dsh-curl
+      name: '@local/dsh-curl'
+      config:
+        timeoutMs: 30000
+        maxResponseBytes: 16777216
